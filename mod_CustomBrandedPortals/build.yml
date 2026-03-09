@@ -1,0 +1,8 @@
+title:
+    Custom-branded portals
+version:
+    1.0.6
+purpose:
+    To examine how to leverage Azure DevOps and a containerization technology to implement continuous delivery of microservices.
+tags:
+    [Web Application, LAMP, Cognitive Services, Bing API, Bot Service, Logic Apps, Azure Automation]

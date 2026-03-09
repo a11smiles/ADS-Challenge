@@ -1,0 +1,63 @@
+title:
+  Contoso Insurance
+subtitle:
+  Cloud Migration and Modernization
+version:
+  1.0.7
+purpose:
+  Migrating an on-prem infrastructure to the cloud while adhering to certain regulatory requirements like PCI and HIPAA.
+tags:
+  [FSI]
+config: {
+  build: [
+    https://wwl-gfpl@dev.azure.com/wwl-gfpl/TC%20Scale%20and%20Delivery/_git/mod_ClaimsManagement,
+    https://wwl-gfpl@dev.azure.com/wwl-gfpl/TC%20Scale%20and%20Delivery/_git/mod_HelpDesk,
+    https://wwl-gfpl@dev.azure.com/wwl-gfpl/TC%20Scale%20and%20Delivery/_git/mod_CustomBrandedPortals,
+  ],
+  company: {
+    long: Contoso Ltd.,
+    short: Contoso
+  },
+  personas:
+    [
+      cio: {
+        name: {
+          first: Casey,
+          last: Jensen
+        },
+        title: CIO,
+        gender: {
+          lower: he,
+          upper: He,
+          plower: his,
+          pupper: His
+        }
+      },
+      dirSoftware: { 
+        name: {
+          first: Brian,
+          last: Stitt
+        },
+        title: Director of Software Engineering,
+        gender: {
+          lower: he,
+          upper: He,
+          plower: his,
+          pupper: His
+        }
+      },
+      ciso: {
+        name: {
+          first: David,
+          last: Furlong
+        },
+        title: CISO,
+        gender: {
+          lower: he,
+          upper: He,
+          plower: his,
+          pupper: His
+        }
+      }
+    ]
+  }

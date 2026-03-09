@@ -1,0 +1,2 @@
+# Overview
+This project is a small, sample architecture that is provided to participants prior to their arrival at the ADS Challenge event. The architecture is used as content for the mock discovery session.

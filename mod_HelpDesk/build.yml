@@ -1,0 +1,8 @@
+title:
+    Help desk
+version:
+    1.0.3
+purpose:
+    Explore uses for Azure Automation for managing application lifecycles, Cognitive Services, such as sentiment analysis, for interacting with customers, and Bing API for voice recognition.
+tags:
+    [Web Application, LAMP, Cognitive Services, Bing API, Bot Service, Logic Apps, Azure Automation]

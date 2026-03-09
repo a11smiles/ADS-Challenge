@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i');
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    line-height: 1.5em;
+}
+
+h1 { 
+    line-height: normal;
+    page-break-before: always;
+    color: #0D47A1;
+    border-bottom: 1px solid #0D47A1;
+}
+
+h1#title {
+    border:0px;
+    margin-top:300px;
+    font-size:2.75em;
+    margin-bottom:10px;
+    text-align:right;
+}
+
+#titlemeta {
+    text-align: right;
+}
+
+span#subtitle {
+    display: block;
+    font-size: 1.5em;
+    margin-bottom:30px;
+}
+
+span#version {
+    display: block;
+    font-size: 1.15em;
+    color:#999;
+}
+
+h2 {
+    line-height: normal;
+    margin: 30px 0px 0px 0px;
+    padding:0px;
+}

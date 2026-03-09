@@ -1,0 +1,38 @@
+title:
+  Some Title
+version:
+  1.0.0
+purpose:
+  Explain a purpose for the module
+config: [
+  options: [
+    subtitle:
+      A simple subtitle,
+    requireServices:
+      true,
+    services:
+      [Tier 2 Service 1, Tier 2 Service 2],
+    build: [
+      {
+        url: Url to repo 1,
+        version: 1.0.0 
+      },
+      {
+        url: Url to repo 2,
+        version: 1.0.0 
+      }
+    ]
+  ],
+  variables: [
+    en-us: {
+      someVariable: someValue
+    },
+    en-uk: {
+      someVariable: someValue
+    },
+    invariant: {
+      someVariable: someValue,
+      anotherVariable: anotherValue
+    }
+  ]
+]

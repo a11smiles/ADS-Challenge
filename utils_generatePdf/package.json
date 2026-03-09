@@ -1,0 +1,21 @@
+{
+  "name": "utils_generatepdf",
+  "version": "1.0.0",
+  "description": "Generates the PDFs from markdown source",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://wwl-gfpl@dev.azure.com/wwl-gfpl/TC%20Scale%20and%20Delivery/_git/utils_generatePdf"
+  },
+  "author": "Joshua Davis <josdavis@microsoft.com>",
+  "license": "MIT",
+  "dependencies": {
+    "js-yaml": "^3.12.0",
+    "minimist": "^1.2.0",
+    "puppeteer": "^1.10.0",
+    "showdown": "^1.8.7"
+  }
+}

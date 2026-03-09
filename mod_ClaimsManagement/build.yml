@@ -1,0 +1,8 @@
+title:
+    Claims management
+version:
+    1.0.3
+purpose:
+    To explore approaches for moving a legacy, on-premises application to the cloud and introduce artifical intelligence and Bing APIs.
+tags:
+    [Web Application, .NET Framework, Cognitive Services, Machine Learning, Bing API, Bot Service, SQL Server, API Management]

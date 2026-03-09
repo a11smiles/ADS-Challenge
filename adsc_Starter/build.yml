@@ -1,0 +1,64 @@
+title:
+  Sample Title
+subtitle:
+  A subheading or subtitle for the scenario. Possibly a one-line description of the scenario.
+version:
+  1.0.0
+puprose:
+  The overarching purpose of the scenario and what's trying to be accomplished
+config: {
+  build: [
+    {
+      url: Url to repo 1,
+      version: 1.0.0 
+    },
+    {
+      url: Url to repo 2,
+      version: 1.0.0 
+    }
+  ],
+  variables: {
+    en-us: {
+      chips: chips,
+      fries: fries
+    },
+    en-uk: {
+      chips: crisps,
+      fries: chips
+    },
+    invariant: {
+      company: {
+        long: Contoso Ltd.,
+        short: Contoso
+      },
+      personas:
+        [
+          cio: {
+            name: {
+              first: Casey,
+              last: Jensen
+            },
+            title: CIO,
+            gender: M
+          },
+          dirSoftware: {
+            name: {
+              first: Brian,
+              last: Stitt
+            },
+            title: Director of Software Engineering,
+            gender: M
+          },
+          ciso: {
+            name: {
+              first: David,
+              last: Furlong
+            },
+            title: CISO,
+            gender: M
+          }
+        ]
+      }
+    }
+  }
+}
